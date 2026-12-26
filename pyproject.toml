@@ -1,0 +1,28 @@
+[project]
+name = "mva"
+version = "0.1.0"
+description = "An AI agent that answers all your question from a soccer match video/clip"
+readme = "README.md"
+authors = [
+    { name = "Veer", email = "veergajjar1201@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "anthropic>=2.25.0",
+    "psycopg[binary]>=3.3.11",
+]
+
+[project.scripts]
+mva = "mva:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+data = [
+    "soccernet>=0.2.0",
+]
+dev = [
+    "pre-commit>=4.7.0",
+]

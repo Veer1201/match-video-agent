@@ -1,0 +1,12 @@
+#secrets
+.env
+
+#Data
+/data/
+
+#virtual environments
+__pycache__
+.venv
+
+#Mac and outputs
+.DS_Store
